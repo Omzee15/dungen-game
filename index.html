@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumen Hollow — Neha's Dungeon Town</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="vignette"></div>
+
+<!-- HUD -->
+<div id="hud">
+  <div class="hud-pill">WASD move &nbsp;·&nbsp; SHIFT run &nbsp;·&nbsp; E interact &nbsp;·&nbsp; M map</div>
+  <div class="hud-pill" id="sparks">✦ Sparks: 0</div>
+  <div class="hud-pill hidden" id="inv"></div>
+</div>
+
+<!-- Quest tracker (story mode) -->
+<div id="quest" class="hidden">
+  <div id="quest-title">★ QUEST</div>
+  <div id="quest-text"></div>
+</div>
+
+<!-- Area toast -->
+<div id="toast"></div>
+
+<!-- Dialog box -->
+<div id="dialog" class="hidden">
+  <div id="dialog-portrait"></div>
+  <div id="dialog-content">
+    <div id="dialog-name"></div>
+    <div id="dialog-text"></div>
+    <div id="dialog-hint">▼ space</div>
+  </div>
+</div>
+
+<!-- Minigame / popup modal -->
+<div id="modal" class="hidden">
+  <div id="modal-card">
+    <div id="modal-title"></div>
+    <div id="modal-body"></div>
+    <button id="modal-close">✕</button>
+  </div>
+</div>
+
+<!-- Town map overlay -->
+<div id="map-overlay" class="hidden">
+  <div id="map-card">
+    <div id="map-title">🗺 LUMEN HOLLOW</div>
+    <canvas id="map-canvas" width="640" height="487"></canvas>
+    <div id="map-hint">M / ESC to close</div>
+  </div>
+</div>
+
+<!-- Title screen -->
+<div id="title">
+  <div id="title-card">
+    <h1>LUMEN HOLLOW</h1>
+    <div id="title-sub">a cozy spirit-town adventure<br>with Neha ✨</div>
+    <div id="title-buttons">
+      <button id="btn-story">📖 STORY MODE</button>
+      <button id="btn-free">🌙 FREE ROAM</button>
+    </div>
+    <div id="title-hint">WASD move · E interact · M map</div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
